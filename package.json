@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-notifier",
+  "version": "1.0.0",
+  "description": "Sistema de notificações WhatsApp para lembretes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["whatsapp", "notifications", "reminders"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "dotenv": "^16.3.1",
+    "body-parser": "^1.20.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
